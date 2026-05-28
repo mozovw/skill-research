@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables & credentials
+.env
+.env.*
+!.env.example
+.trae/scripts/.env.ima
+.trae/scripts/.xhs_cookies.json
+
+# IDE
+.claude/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ZIP archives (can be regenerated)
+zips/*.zip
+
+# Generated output files
+mds/
+
+raw/
+.trae/.env.ima
+.trae/.xhs_cookies.json
+.claude/
+
+CLADDE.md
